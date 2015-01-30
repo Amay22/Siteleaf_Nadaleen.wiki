@@ -16,6 +16,9 @@ e.g.
 In this tag the value for the body which is the post  is replaced here. The Body value is the data we put in on the development website.
 
 
+![](https://github.com/Amay22/Siteleaf_Nadaleen/blob/master/Repo/body.png)
+
+
 * Tag markup (which cannot resolve to text) is surrounded by
 		{% matched pairs of curly brackets and percent signs %}
 
