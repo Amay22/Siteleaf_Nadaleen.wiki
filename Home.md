@@ -15,7 +15,7 @@ The actual development for the website is quiet easy. The entire concept of the 
 
 
 | Feature  | Yes/No | Source | 
-| ------------- | ------------- |
+| ------------- | ------------- |------------- |
 Search Engine Optimization	| Yes |There are no separate settings for SEO. But every Page can have all SEO relevant attributes like meta tags and meta descriptions.|
 Options for pushing content to social media|	No	| |
 Form Management within CMS |	No	||
