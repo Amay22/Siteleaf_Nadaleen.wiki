@@ -14,3 +14,9 @@ For more on Liquid tags ,filters and even programmable code like if-else and for
 
 Also the Jekyll tags and filters are accessible in siteleaf which can be found here:
 http://jekyllrb.com/docs/templates/
+
+
+## File names
+
+The base template is the default.html. It must always be present in the root folder. Whatever this default.html includes must have an underscore ( _ ) in the beginning like _header.html but the underscore is not required in the includes syntax of the default.html.
+http://www.siteleaf.com/help/themes/naming-your-files/
