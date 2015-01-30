@@ -6,5 +6,6 @@ The siteleaf development environment supports Markdown and it doesn’t really r
 
 http://destroytoday.com/blog/markdown-in-siteleaf/
 
+![](https://github.com/Amay22/Siteleaf_Nadaleen/blob/master/Repo/markdown.png)
 
 The actual development for the website is quiet easy. The entire concept of the html code made on the fly is built upon liquid and metadata concept.
