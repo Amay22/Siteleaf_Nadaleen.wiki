@@ -45,3 +45,48 @@ Here is basic example of how the default.html file looks.
 The default.html is the basic layout for all the webpages and is the single most important file that needs to be present in the local directory to be present.
 
 The basic directory structure may look like this:
+
+
+
+
+## Using the liquid template feature along with variables:
+
+
+		<html>
+		<head>
+			<title>{{site.title}} | {{title}}</title>
+		</head>
+		<body>
+		  <h1>{{title}}</h1>
+
+		  <article>{{body}}</article>
+
+		  {% if parent %}
+		  <p><a href="{{parent.url}}">&larr; Go back</a></p>
+		  {% endif %}
+
+		</body>
+		</html>
+
+## Check out the liquid tags and markup. Most common used variables are:
+
+site contains global variables available to all pages.
+
+Variable			Description
+site.title			The title of your website.
+site.domain			Your website’s domain name 
+site.permalink		Your website’s full address
+site.pages			A nested array of pages.
+site.posts			Array of all posts in all pages.
+site.feed_url		URL to your website’s RSS feed
+
+{{title}} is the title of the page. 
+
+And there are a lot of them. To get the full list view: http://www.siteleaf.com/help/themes/variables/
+
+To get the size or number items in a variables like pages or assets or etc. the following code is used:
+
+		{{assets | size}}
+
+		{{pages | size}}
+
