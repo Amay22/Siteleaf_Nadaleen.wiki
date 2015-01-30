@@ -6,6 +6,7 @@ Most interesting construct of the siteleaf development environment is the metada
 
 This is what I have in my HTML file. Now on my development environment is:
  
+![](https://github.com/Amay22/Siteleaf_Nadaleen/blob/master/Repo/metada.png)
 		{{%Meta%}}		
 		
 returns all the metadata.
