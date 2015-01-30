@@ -44,8 +44,6 @@ Here is basic example of how the default.html file looks.
 
 The default.html is the basic layout for all the webpages and is the single most important file that needs to be present in the local directory to be present.
 
-The basic directory structure may look like this:
-
 
 
 
