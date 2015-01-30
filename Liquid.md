@@ -11,29 +11,34 @@ These type of tags are used for mostly metadata and variables so that we can upl
 
 e.g.
 
-{{ body }}
+		{{ body }}
 
 In this tag the value for the body which is the post  is replaced here. The Body value is the data we put in on the development website.
 
 
 * Tag markup (which cannot resolve to text) is surrounded by
-{% matched pairs of curly brackets and percent signs %}
+		{% matched pairs of curly brackets and percent signs %}
 
 e.g. as this doesn’t resolve to text we use it mostly for replacements.
 
-{% include 'includes/footer' %}
+		{% include 'includes/footer' %}
+		
+		
 This code will replace the code with footer.html file in the _includes folder.
 Here is basic example of how the default.html file looks.
+
+
 {% include 'includes/header' %}
     <div id="content" class="clearfix">
       <aside>
-        <h2 class="hero">{{ meta['aside'] }}</h2>
+        <h2 class="hero">{{meta['aside']}}</h2>
       </aside>
       <main>
         {{ body }}
-      </main>    </div>
-
+      </main> </div>
 {% include 'includes/footer' %}
 
+
 The default.html is the basic layout for all the webpages and is the single most important file that needs to be present in the local directory to be present.
+
 The basic directory structure may look like this:
