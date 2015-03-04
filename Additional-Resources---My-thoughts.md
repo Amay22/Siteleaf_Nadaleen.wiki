@@ -17,9 +17,15 @@ Now if we port a theme from anywhere we’ll always have some sort misalignment 
 
 ## Access Control
 It has good access control rights.
+
 Admin – controls everything including themes
+
 Publisher – controls everything except themes
+
 Author – controls only their very own post.
+
+Owner - Has all access. 
+
 It can all be done on the website in the users link in the sidebar.
 
 
